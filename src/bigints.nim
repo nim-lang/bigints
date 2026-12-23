@@ -15,9 +15,9 @@ type
 
 
 # forward declarations
-func succ*(a: BigInt, b: int = 1): BigInt
-func inc*(a: var BigInt, b: int = 1)
-func dec*(a: var BigInt, b: int = 1)
+func succ*(a: BigInt, b: int = 1): BigInt {.raises: [].}
+func inc*(a: var BigInt, b: int = 1) {.raises: [].}
+func dec*(a: var BigInt, b: int = 1) {.raises: [].}
 
 
 func normalize(a: var BigInt) =
